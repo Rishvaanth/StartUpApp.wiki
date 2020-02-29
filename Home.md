@@ -1,6 +1,6 @@
 # Welcome to the StartUpApp wiki!
 
-## Screenshot![App Screenshot](https://drive.google.com/open?id=1rRdV0YttWygcWmzjrLhvXlfKUZUOlvoL)
+## Screenshot! 
 
 
 
